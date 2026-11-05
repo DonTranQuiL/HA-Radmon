@@ -6,6 +6,7 @@
 
 **Background radiation from any [radmon.org](https://radmon.org) Geiger counter station in Home Assistant: CPM, µSv/h, an online check and a radiation alert.**
 
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&repository=HA-Radmon&category=integration)
 [![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DonTranQuiL&repository=HA-Radmon&category=integration)
 [![Open your Home Assistant instance and start setting up Radmon.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=radmon_scrape)
 
@@ -48,9 +49,16 @@
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace (Home Assistant 2026.11 and newer, recommended)
 
-**Radmon** is submitted to the **HACS default list**, so you can install it straight from the HACS store:
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&repository=HA-Radmon&category=integration)
+
+1. In Home Assistant, go to **Settings > Marketplace** and search for **Radmon** (or use the button above).
+2. Open it and select **Install**. The setup starts right away, no restart needed.
+
+### HACS (Home Assistant before 2026.11)
+
+**Radmon** is in the **HACS default list**, so you can install it straight from the HACS store:
 
 1. Open **HACS** (or click **Open in HACS** above) in your sidebar and search for **Radmon**.
 2. Open it and click **Download**.
