@@ -237,6 +237,12 @@ logger:
     custom_components.radmon_scrape: debug
 ```
 
+## Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/HA-Radmon/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/HA-Radmon/security/policy) to report a security issue privately.
+
 ## Credits
 
 - Data from [radmon.org](https://radmon.org), run by volunteers (thanks to Simomax and mw0uzo for the service and its API) and fed by its community of station owners
